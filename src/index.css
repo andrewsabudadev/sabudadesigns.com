@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #F5EFE7;
+  --coral: #FF8B94;
+  --salmon: #FFB5A7;
+  --sky-blue: #B8E1F7;
+  --sage: #A8BBA0;
+  --olive: #8B9556;
+  --warm-red: #E74C3C;
+  --white: #FFFFFF;
+  --text-dark: #4A4A4A;
+  --text-light: #7A7A7A;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+}
+
+::selection {
+  background: var(--coral);
+  color: var(--white);
+}
+
+html {
+  scroll-behavior: smooth;
+}
